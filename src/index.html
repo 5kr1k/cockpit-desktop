@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cockpit Desktop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h1>Cockpit Desktop</h1>
+      <p id="status">Checking Cockpit on localhost:9090…</p>
+      <button id="retry" hidden>Retry</button>
+      <p class="hint">
+        If Cockpit is not running, you can enable it with:<br />
+        <code>sudo systemctl enable --now cockpit.socket</code>
+      </p>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
